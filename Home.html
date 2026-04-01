@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AniVerse</title>
+<link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <h1 class="logo">AniVerse</h1>
+  <ul class="nav-links">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <button class="dark-btn" id="darkModeToggle" onclick="toggleDarkMode()">🌙</button>
+  </ul>
+</nav>
+
+<div class="header-text">
+  <h2>Welcome to Aniverse</h2>
+  <p>Discover, browse, and collect your favorite anime figures.</p>
+</div>
+
+<div class="slideshow-container">
+
+  <div class="slide mySlides fade">
+    <img src="https://cdn.wallpapersafari.com/28/72/eMnp5F.jpg" alt="">
+  </div>
+
+  <div class="slide mySlides fade">
+    <img src="https://images.wallpapersden.com/image/download/akatsuki-organization-anime_a2xqbGeUmZqaraWkpJRoamVlrWZra20.jpg" alt="">
+  </div>
+
+  <div class="slide mySlides fade">
+    <img src="https://images4.alphacoders.com/978/thumb-1920-978847.jpg" alt="">   
+  </div>
+
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+
+<div class="dots">
+  <span class="dot" onclick="currentSlide(1)"></span>
+  <span class="dot" onclick="currentSlide(2)"></span>
+  <span class="dot" onclick="currentSlide(3)"></span>
+</div>
+
+<div class="product-row">
+
+  <div class="product-card">
+    <img src="https://img.lazcdn.com/g/p/3e337584e743290875ee0125b47d53b6.jpg_720x720q80.jpg" width="180">
+    <p class="price">Gear 4 Luffy</p>
+    <p class="price">₱900</p>
+    <button onclick="addToCart('Gear 4 Luffy',900)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://laz-img-sg.alicdn.com/p/5116ad308aab9b4b292628c6409d5725.jpg" width="180">
+    <p class="price">Rimuru Tempest</p>
+    <p class="price">₱850</p>
+    <button onclick="addToCart('Rimuru Tempest',850)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://ph-test-11.slatic.net/p/3ae373a9c12d04a557d65e2b01fb1641.jpg" width="180">
+    <p class="price">Zoro</p>
+    <p class="price">₱880</p>
+    <button onclick="addToCart('Zoro',880)">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://cf.shopee.ph/file/sg-11134202-7rdwy-mcc44kd7xrdsbb" width="180">
+    <p class="price">Satoru Gojo</p>
+    <p class="price">₱1580</p>
+    <button onclick="addToCart('Satoro Gojo',1580)">Add to Cart</button>
+    
+  </div>
+
+  <div class="product-card">
+    <img src="https://otakuhobbitoysph.com/cdn/shop/files/01-11_fcfdc951-815d-4d84-b07f-c0c6bc438b65.jpg?v=1696945799&width=1445" width="180">
+    <p class="price">Tanjiro Kamado</p>
+    <p class="price">₱260</p>
+    <button onclick="addToCart('Tanjiro Kamado',260)">Add to Cart</button>
+    
+  </div>
+  
+  <div class="product-card">
+    <img src="https://u-mercari-images.mercdn.net/photos/m16893413560_3.jpg" width="180">
+    <p class="price">Diablo</p>
+    <p class="price">₱680</p>
+    <button onclick="addToCart('Diablo',680)">Add to Cart</button>
+    
+  </div>
+
+</div>
+
+<div id="checkoutPopup" class="checkout-popup">
+  <div class="popup-content">
+    <h3>Your Cart</h3>
+
+
+    <ul id="checkoutList"></ul>
+
+    <p><b>Total: ₱<span id="checkoutTotal">0</span></b></p>
+
+    <button onclick="closePopup()">Close</button>
+    <button onclick="completePurchase()">Checkout</button>
+  </div>
+</div>
+
+
+<button class="checkout-btn" onclick="checkout()">Checkout</button>
+
+<div class="footer">
+  <p>© 2025 AniVerse</p>
+</div>
+
+<script src="FinalProject_Lopez.js"></script>
+</body>
+</html>
